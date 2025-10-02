@@ -1,0 +1,85 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9f9;
+  color: #212529;
+  margin: 0;
+  padding: 0;
+}
+
+
+.navbar {
+  background: #ffffff !important;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #212529 !important;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #e63946 !important;
+}
+
+
+h1, h2, h3 {
+  font-weight: 600;
+  color: #212529;
+  margin-bottom: 0.75rem;
+}
+
+
+.card {
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  background: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #212529;
+}
+
+/* Botones simples */
+.btn-primary {
+  background: #255fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-weight: 500;
+  color: #ffffff;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #0f36b4;
+  transform: translateY(-2px);
+}
+
+/* Footer simple */
+.footer {
+  background: #ffffff;
+  color: #6c757d;
+  text-align: center;
+  padding: 20px 0;
+  border-top: 1px solid #e0e0e0;
+}
+
+.footer a {
+  color: #c619cc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
